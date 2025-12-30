@@ -1,0 +1,3105 @@
+# //  Questa Sim-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+ls
+# axi_env.sv
+# axi_interface.sv
+# axi_sbd.sv
+# axi_test.sv
+# axi_tx.sv
+# common.sv
+# etch21852
+# etch2690
+# run.do
+# top.sv
+# transcript
+# tr_db.log
+# vsim_stacktrace.vstf
+# vsim.wlf
+# wave.do
+# work
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 15:40:48 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling package uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling interface axi_interface
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 15:40:49 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -novopt -suppress 12110 top -sv_lib /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi "+UVM_VERBOSITY=UVM_NONE" "+UVM_TESTNAME=test_wr_rd" 
+# Start time: 15:40:49 on Jun 24,2025
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_22866/linux_x86_64_gcc-10.3.0/export_tramp.so
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# Loading work.top
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.axi_interface
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.axi_interface
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 111
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 45
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 33
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 32
+# Compiling /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_22866/linux_x86_64_gcc-10.3.0/exportwrapper.c
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_22866/linux_x86_64_gcc-10.3.0/vsim_auto_compile.so
+# Loading /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi.so
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               test_wr_rd              -     @339 
+#   env                      axi_env                 -     @350 
+#     magent                 axi_magent              -     @365 
+#       cov                  axi_cov                 -     @558 
+#         analysis_imp       uvm_analysis_imp        -     @567 
+#       drv                  axi_driver              -     @529 
+#         rsp_port           uvm_analysis_port       -     @548 
+#         seq_item_port      uvm_seq_item_pull_port  -     @538 
+#       m_mon                axi_monitor             -     @577 
+#         ap_port            uvm_analysis_port       -     @600 
+#       sqr                  uvm_sequencer           -     @392 
+#         rsp_export         uvm_analysis_export     -     @401 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @519 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sagent                 axi_sagent              -     @374 
+#       resp                 axi_responder           -     @615 
+#       smon                 axi_monitor             -     @624 
+#         ap_port            uvm_analysis_port       -     @767 
+#     sbd                    axi_sbd                 -     @383 
+#       sbd_imp              uvm_analysis_imp        -     @777 
+# --------------------------------------------------------------
+# 
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @815                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    15                             
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @845                           
+#   burst_len                    integral      4     'h3                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h838e0d65                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    545                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @849                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'ha                            
+#   addr                         integral      32    'h7c09c9bb                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    715                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @853                           
+#   burst_len                    integral      4     'h7                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'h2077455d                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1245                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @857                           
+#   burst_len                    integral      4     'h1                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'hd244baf3                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1535                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @861                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'h359b6bd                      
+#     [1]                        integral      32    'h73502c4c                     
+#     [2]                        integral      32    'h18398c89                     
+#     [3]                        integral      32    'he18c72f9                     
+#     [4]                        integral      32    'hbcbae943                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'he550bf6b                     
+#     [12]                       integral      32    'h41ccd032                     
+#     [13]                       integral      32    'hc96d3ed7                     
+#     [14]                       integral      32    'h6af73e17                     
+#     [15]                       integral      32    'hdbcd6e1d                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1645                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @865                           
+#   burst_len                    integral      4     'h3                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h838e0d65                     
+#   dataQ                        da(integral)  4     -                              
+#     [0]                        integral      32    'hed2d472                      
+#     [1]                        integral      32    'hd45e5275                     
+#     [2]                        integral      32    'hd54d3e24                     
+#     [3]                        integral      32    'h71691c1f                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2145                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @869                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'ha                            
+#   addr                         integral      32    'h7c09c9bb                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'h2143efcc                     
+#     [1]                        integral      32    'h6f83d16f                     
+#     [2]                        integral      32    'h79fd1b0c                     
+#     [3]                        integral      32    'h4174a544                     
+#     [4]                        integral      32    'h8c9350c4                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'h6292146                      
+#     [12]                       integral      32    'h8fc93963                     
+#     [13]                       integral      32    'hfeff305a                     
+#     [14]                       integral      32    'heeec73c                      
+#     [15]                       integral      32    'h36baf7b7                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2285                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @873                           
+#   burst_len                    integral      4     'h7                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'h2077455d                     
+#   dataQ                        da(integral)  8     -                              
+#     [0]                        integral      32    'hbb69e0a0                     
+#     [1]                        integral      32    'h33c9e8bd                     
+#     [2]                        integral      32    'hf00f6a54                     
+#     [3]                        integral      32    'h21d4e65a                     
+#     [4]                        integral      32    'he4d76d56                     
+#     [5]                        integral      32    'hd5dfdac8                     
+#     [6]                        integral      32    'h13cae47d                     
+#     [7]                        integral      32    'h5b4d954                      
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2785                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @877                           
+#   burst_len                    integral      4     'h1                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'hd244baf3                     
+#   dataQ                        da(integral)  2     -                              
+#     [0]                        integral      32    'hc0eee374                     
+#     [1]                        integral      32    'h2ada2a27                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    3045                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ** Note: $finish    : /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(517)
+#    Time: 3625 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 15:47:00 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# ** Error: ** while parsing file included at top.sv(14)
+# ** at axi_sbd.sv(36): (vlog-2164) Class or package 'common' not found.
+# ** Error: ** while parsing file included at top.sv(14)
+# ** at axi_sbd.sv(36): (vlog-2730) Undefined variable: 'common'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(14)
+# ** at axi_sbd.sv(36): near "::": syntax error, unexpected ::.
+# ** Error: ** while parsing file included at top.sv(14)
+# ** at axi_sbd.sv(40): (vlog-2164) Class or package 'common' not found.
+# ** Error: ** while parsing file included at top.sv(14)
+# ** at axi_sbd.sv(40): (vlog-2730) Undefined variable: 'common'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(14)
+# ** at axi_sbd.sv(40): near "::": syntax error, unexpected ::.
+# End time: 15:47:01 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 6, Warnings: 0
+# ** Error: /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/linux_x86_64/vlog failed.
+# Error in macro ./run.do line 1
+# /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/linux_x86_64/vlog failed.
+#     while executing
+# "vlog top.sv +incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/"
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 15:47:40 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg (uvm-1.2 Built-in)
+# ** Warning: ../AGENT/MASTER_AGENT/axi_monitor.sv(44): (vlog-8386) An enum variable 'this.wr_tx[this.vif.bid].wr_rd_t' of type 'wr_rd' may only be assigned the same enum typed variable or one of its values. Integer Value '1' requires an explicit cast.
+# -- Compiling package uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling interface axi_interface
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 15:47:41 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# End time: 15:47:41 on Jun 24,2025, Elapsed time: 0:06:52
+# Errors: 1, Warnings: 5
+# vsim -novopt -suppress 12110 top -sv_lib /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi "+UVM_VERBOSITY=UVM_NONE" "+UVM_TESTNAME=test_wr_rd" 
+# Start time: 15:47:41 on Jun 24,2025
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_6401/linux_x86_64_gcc-10.3.0/export_tramp.so
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# Loading work.top
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work.axi_interface
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.axi_interface
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 111
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 45
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 33
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 32
+# Compiling /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_6401/linux_x86_64_gcc-10.3.0/exportwrapper.c
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_6401/linux_x86_64_gcc-10.3.0/vsim_auto_compile.so
+# Loading /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi.so
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               test_wr_rd              -     @339 
+#   env                      axi_env                 -     @350 
+#     magent                 axi_magent              -     @365 
+#       cov                  axi_cov                 -     @558 
+#         analysis_imp       uvm_analysis_imp        -     @567 
+#       drv                  axi_driver              -     @529 
+#         rsp_port           uvm_analysis_port       -     @548 
+#         seq_item_port      uvm_seq_item_pull_port  -     @538 
+#       m_mon                axi_monitor             -     @577 
+#         ap_port            uvm_analysis_port       -     @592 
+#       sqr                  uvm_sequencer           -     @392 
+#         rsp_export         uvm_analysis_export     -     @401 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @519 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sagent                 axi_sagent              -     @374 
+#       resp                 axi_responder           -     @608 
+#       smon                 axi_monitor             -     @617 
+#         ap_port            uvm_analysis_port       -     @756 
+#     sbd                    axi_sbd                 -     @383 
+#       sbd_imp              uvm_analysis_imp        -     @767 
+# --------------------------------------------------------------
+# 
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @838      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @834      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @805                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    15                             
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  711
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @851      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'hd8f0b7d8
+#     [1]         integral      32    'hb278ffab
+#     [2]         integral      32    'h95b0ea21
+#     [3]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  711
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  711
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @847      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'hd8f0b7d8
+#     [1]         integral      32    'hb278ffab
+#     [2]         integral      32    'h95b0ea21
+#     [3]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  711
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @843                           
+#   burst_len                    integral      4     'h3                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h838e0d65                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    545                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1241
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[10]       axi_tx        -     @863      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hf44cd051
+#     [1]         integral      32    'h3f1864e2
+#     [2]         integral      32    'h18363382
+#     [3]         integral      32    'h54a2eb5d
+#     [4]         integral      32    'h9972387d
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h8ac5c1bd
+#     [12]        integral      32    'h72dbd471
+#     [13]        integral      32    'h339779ea
+#     [14]        integral      32    'hcbb246b0
+#     [15]        integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 10                 1241
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1241
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[10]       axi_tx        -     @859      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hf44cd051
+#     [1]         integral      32    'h3f1864e2
+#     [2]         integral      32    'h18363382
+#     [3]         integral      32    'h54a2eb5d
+#     [4]         integral      32    'h9972387d
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h8ac5c1bd
+#     [12]        integral      32    'h72dbd471
+#     [13]        integral      32    'h339779ea
+#     [14]        integral      32    'hcbb246b0
+#     [15]        integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 10                 1241
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @855                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'ha                            
+#   addr                         integral      32    'h7c09c9bb                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    715                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1531
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @875      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'h67dd577c
+#     [1]         integral      32    'he7b82358
+#     [2]         integral      32    'hb0ba4d79
+#     [3]         integral      32    'h8a9990dc
+#     [4]         integral      32    'hd45f39e6
+#     [5]         integral      32    'h95de8e33
+#     [6]         integral      32    'ha3c40331
+#     [7]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1531
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1531
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @871      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'h67dd577c
+#     [1]         integral      32    'he7b82358
+#     [2]         integral      32    'hb0ba4d79
+#     [3]         integral      32    'h8a9990dc
+#     [4]         integral      32    'hd45f39e6
+#     [5]         integral      32    'h95de8e33
+#     [6]         integral      32    'ha3c40331
+#     [7]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1531
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @867                           
+#   burst_len                    integral      4     'h7                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'h2077455d                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1245                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1641
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @887      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  2     -         
+#     [0]         integral      32    'he7676b  
+#     [1]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1641
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1641
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @883      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  2     -         
+#     [0]         integral      32    'he7676b  
+#     [1]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1641
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @879                           
+#   burst_len                    integral      4     'h1                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'hd244baf3                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1535                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2141
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @895      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2141
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @899      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02401BA
+# actual_op=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @891                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'h359b6bd                      
+#     [1]                        integral      32    'h73502c4c                     
+#     [2]                        integral      32    'h18398c89                     
+#     [3]                        integral      32    'he18c72f9                     
+#     [4]                        integral      32    'hbcbae943                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'he550bf6b                     
+#     [12]                       integral      32    'h41ccd032                     
+#     [13]                       integral      32    'hc96d3ed7                     
+#     [14]                       integral      32    'h6af73e17                     
+#     [15]                       integral      32    'hdbcd6e1d                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1645                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2181
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @907      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2181
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @911      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02801BA
+# actual_op=03701BA
+# expected_output=02801BA actual_output=03701BA
+#########################monitor rd_tx#####################                 2281
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @907      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'hc90fe8c7
+#     [1]         integral      32    'hd8f0b7d8
+#     [2]         integral      32    'hd8f0b7d8
+#     [3]         integral      32    'hb278ffab
+#     [4]         integral      32    'hb278ffab
+#     [5]         integral      32    'h95b0ea21
+#     [6]         integral      32    'h95b0ea21
+#     [7]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  8     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     [5]         integral      32    'h1       
+#     [6]         integral      32    'h1       
+#     [7]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2281
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @911      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'hc90fe8c7
+#     [1]         integral      32    'hd8f0b7d8
+#     [2]         integral      32    'hd8f0b7d8
+#     [3]         integral      32    'hb278ffab
+#     [4]         integral      32    'hb278ffab
+#     [5]         integral      32    'h95b0ea21
+#     [6]         integral      32    'h95b0ea21
+#     [7]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  8     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     [5]         integral      32    'h1       
+#     [6]         integral      32    'h1       
+#     [7]         integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02A01BA
+# actual_op=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @903                           
+#   burst_len                    integral      4     'h3                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h838e0d65                     
+#   dataQ                        da(integral)  4     -                              
+#     [0]                        integral      32    'hed2d472                      
+#     [1]                        integral      32    'hd45e5275                     
+#     [2]                        integral      32    'hd54d3e24                     
+#     [3]                        integral      32    'h71691c1f                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2145                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2321
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @919      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2321
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @923      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02E01BA
+# actual_op=03A01BA
+# expected_output=02E01BA actual_output=03A01BA
+#########################monitor rd_tx#####################                 2781
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @919      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'hd0bf4c29
+#     [1]         integral      32    'hf44cd051
+#     [2]         integral      32    'hf44cd051
+#     [3]         integral      32    'h3f1864e2
+#     [4]         integral      32    'h3f1864e2
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h339779ea
+#     [28]        integral      32    'h339779ea
+#     [29]        integral      32    'hcbb246b0
+#     [30]        integral      32    'hcbb246b0
+#     [31]        integral      32    'hdbc00632
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2781
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @923      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'hd0bf4c29
+#     [1]         integral      32    'hf44cd051
+#     [2]         integral      32    'hf44cd051
+#     [3]         integral      32    'h3f1864e2
+#     [4]         integral      32    'h3f1864e2
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h339779ea
+#     [28]        integral      32    'h339779ea
+#     [29]        integral      32    'hcbb246b0
+#     [30]        integral      32    'hcbb246b0
+#     [31]        integral      32    'hdbc00632
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+# expext_op=03001BA
+# actual_op=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @915                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'ha                            
+#   addr                         integral      32    'h7c09c9bb                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'h2143efcc                     
+#     [1]                        integral      32    'h6f83d16f                     
+#     [2]                        integral      32    'h79fd1b0c                     
+#     [3]                        integral      32    'h4174a544                     
+#     [4]                        integral      32    'h8c9350c4                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'h6292146                      
+#     [12]                       integral      32    'h8fc93963                     
+#     [13]                       integral      32    'hfeff305a                     
+#     [14]                       integral      32    'heeec73c                      
+#     [15]                       integral      32    'h36baf7b7                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2285                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2821
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @931      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2821
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @935      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @931      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hdbc00632
+#     [1]         integral      32    'h67dd577c
+#     [2]         integral      32    'h67dd577c
+#     [3]         integral      32    'he7b82358
+#     [4]         integral      32    'he7b82358
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h95de8e33
+#     [12]        integral      32    'h95de8e33
+#     [13]        integral      32    'ha3c40331
+#     [14]        integral      32    'ha3c40331
+#     [15]        integral      32    'h8917605f
+#   respQ         da(integral)  16    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h1       
+#     [12]        integral      32    'h1       
+#     [13]        integral      32    'h1       
+#     [14]        integral      32    'h1       
+#     [15]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @935      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hdbc00632
+#     [1]         integral      32    'h67dd577c
+#     [2]         integral      32    'h67dd577c
+#     [3]         integral      32    'he7b82358
+#     [4]         integral      32    'he7b82358
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h95de8e33
+#     [12]        integral      32    'h95de8e33
+#     [13]        integral      32    'ha3c40331
+#     [14]        integral      32    'ha3c40331
+#     [15]        integral      32    'h8917605f
+#   respQ         da(integral)  16    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h1       
+#     [12]        integral      32    'h1       
+#     [13]        integral      32    'h1       
+#     [14]        integral      32    'h1       
+#     [15]        integral      32    'h0       
+# ----------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @927                           
+#   burst_len                    integral      4     'h7                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'h2077455d                     
+#   dataQ                        da(integral)  8     -                              
+#     [0]                        integral      32    'hbb69e0a0                     
+#     [1]                        integral      32    'h33c9e8bd                     
+#     [2]                        integral      32    'hf00f6a54                     
+#     [3]                        integral      32    'h21d4e65a                     
+#     [4]                        integral      32    'he4d76d56                     
+#     [5]                        integral      32    'hd5dfdac8                     
+#     [6]                        integral      32    'h13cae47d                     
+#     [7]                        integral      32    'h5b4d954                      
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2785                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 3081
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @943      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3081
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @947      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3121
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @943      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'h8917605f
+#     [1]         integral      32    'he7676b  
+#     [2]         integral      32    'he7676b  
+#     [3]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  4     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3121
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @947      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'h8917605f
+#     [1]         integral      32    'he7676b  
+#     [2]         integral      32    'he7676b  
+#     [3]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  4     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h0       
+# ----------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @939                           
+#   burst_len                    integral      4     'h1                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'hd244baf3                     
+#   dataQ                        da(integral)  2     -                              
+#     [0]                        integral      32    'hc0eee374                     
+#     [1]                        integral      32    'h2ada2a27                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    3045                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ** Note: $finish    : /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(517)
+#    Time: 3625 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 15:54:26 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg (uvm-1.2 Built-in)
+# ** Warning: ../AGENT/MASTER_AGENT/axi_monitor.sv(44): (vlog-8386) An enum variable 'this.wr_tx[this.vif.bid].wr_rd_t' of type 'wr_rd' may only be assigned the same enum typed variable or one of its values. Integer Value '1' requires an explicit cast.
+# -- Compiling package uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling interface axi_interface
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 15:54:27 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# End time: 15:54:28 on Jun 24,2025, Elapsed time: 0:06:47
+# Errors: 0, Warnings: 5
+# vsim -novopt -suppress 12110 top -sv_lib /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi "+UVM_VERBOSITY=UVM_NONE" "+UVM_TESTNAME=test_wr_rd" 
+# Start time: 15:54:28 on Jun 24,2025
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_19545/linux_x86_64_gcc-10.3.0/export_tramp.so
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# Loading work.top
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.axi_interface
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.axi_interface
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 111
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 45
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 33
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 32
+# Compiling /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_19545/linux_x86_64_gcc-10.3.0/exportwrapper.c
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_19545/linux_x86_64_gcc-10.3.0/vsim_auto_compile.so
+# Loading /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi.so
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               test_wr_rd              -     @339 
+#   env                      axi_env                 -     @350 
+#     magent                 axi_magent              -     @365 
+#       cov                  axi_cov                 -     @558 
+#         analysis_imp       uvm_analysis_imp        -     @567 
+#       drv                  axi_driver              -     @529 
+#         rsp_port           uvm_analysis_port       -     @548 
+#         seq_item_port      uvm_seq_item_pull_port  -     @538 
+#       m_mon                axi_monitor             -     @577 
+#         ap_port            uvm_analysis_port       -     @592 
+#       sqr                  uvm_sequencer           -     @392 
+#         rsp_export         uvm_analysis_export     -     @401 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @519 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sagent                 axi_sagent              -     @374 
+#       resp                 axi_responder           -     @608 
+#       smon                 axi_monitor             -     @617 
+#         ap_port            uvm_analysis_port       -     @756 
+#     sbd                    axi_sbd                 -     @383 
+#       sbd_imp              uvm_analysis_imp        -     @767 
+# --------------------------------------------------------------
+# 
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @838      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @834      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @805                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    15                             
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 1041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @847      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 1041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @851      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02401BA
+# actual_op=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @843                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'hd8f0b7d8                     
+#     [1]                        integral      32    'hb278ffab                     
+#     [2]                        integral      32    'h95b0ea21                     
+#     [3]                        integral      32    'hd0bf4c29                     
+#     [4]                        integral      32    'hf49a9455                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'he96d37e8                     
+#     [12]                       integral      32    'h36d1a1aa                     
+#     [13]                       integral      32    'hcbdd5d61                     
+#     [14]                       integral      32    'h69ebdb85                     
+#     [15]                       integral      32    'h981e2c15                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    545                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# ** Note: $finish    : /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(517)
+#    Time: 1545 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 15:56:41 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(16)
+# ** at axi_test.sv(24): near "endclass": syntax error, unexpected endclass.
+# End time: 15:56:42 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/linux_x86_64/vlog failed.
+# Error in macro ./run.do line 1
+# /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/linux_x86_64/vlog failed.
+#     while executing
+# "vlog top.sv +incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/"
+# ** Error: (vish-7) Failed to open info file "/home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work/_info" in read mode.
+# No such file or directory. (errno = ENOENT)
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 15:56:55 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg (uvm-1.2 Built-in)
+# ** Warning: ../AGENT/MASTER_AGENT/axi_monitor.sv(44): (vlog-8386) An enum variable 'this.wr_tx[this.vif.bid].wr_rd_t' of type 'wr_rd' may only be assigned the same enum typed variable or one of its values. Integer Value '1' requires an explicit cast.
+# -- Compiling package uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling interface axi_interface
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 15:56:56 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# ** Error: (vish-7) Failed to open info file "/home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work/_info" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 15:56:56 on Jun 24,2025, Elapsed time: 0:02:28
+# Errors: 3, Warnings: 5
+# vsim -novopt -suppress 12110 top -sv_lib /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi "+UVM_VERBOSITY=UVM_NONE" "+UVM_TESTNAME=test_wr_rd" 
+# Start time: 15:56:56 on Jun 24,2025
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_26872/linux_x86_64_gcc-10.3.0/export_tramp.so
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# Loading work.top
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI PROTOCOL till scoreboard/verif/top/work.axi_interface
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.axi_interface
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 111
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 45
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 33
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 32
+# Compiling /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_26872/linux_x86_64_gcc-10.3.0/exportwrapper.c
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_26872/linux_x86_64_gcc-10.3.0/vsim_auto_compile.so
+# Loading /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi.so
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               test_wr_rd              -     @339 
+#   env                      axi_env                 -     @350 
+#     magent                 axi_magent              -     @365 
+#       cov                  axi_cov                 -     @558 
+#         analysis_imp       uvm_analysis_imp        -     @567 
+#       drv                  axi_driver              -     @529 
+#         rsp_port           uvm_analysis_port       -     @548 
+#         seq_item_port      uvm_seq_item_pull_port  -     @538 
+#       m_mon                axi_monitor             -     @577 
+#         ap_port            uvm_analysis_port       -     @592 
+#       sqr                  uvm_sequencer           -     @392 
+#         rsp_export         uvm_analysis_export     -     @401 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @519 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sagent                 axi_sagent              -     @374 
+#       resp                 axi_responder           -     @608 
+#       smon                 axi_monitor             -     @617 
+#         ap_port            uvm_analysis_port       -     @756 
+#     sbd                    axi_sbd                 -     @383 
+#       sbd_imp              uvm_analysis_imp        -     @767 
+# --------------------------------------------------------------
+# 
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @838      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @834      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @805                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    15                             
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 1041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @847      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 1041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @851      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02401BA
+# actual_op=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# expected_output=02401BA actual_output=02801BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @843                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'hd8f0b7d8                     
+#     [1]                        integral      32    'hb278ffab                     
+#     [2]                        integral      32    'h95b0ea21                     
+#     [3]                        integral      32    'hd0bf4c29                     
+#     [4]                        integral      32    'hf49a9455                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'he96d37e8                     
+#     [12]                       integral      32    'h36d1a1aa                     
+#     [13]                       integral      32    'hcbdd5d61                     
+#     [14]                       integral      32    'h69ebdb85                     
+#     [15]                       integral      32    'h981e2c15                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    545                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO axi_test.sv(18) @ 1545: uvm_test_top [TESTCASE FAILED] common::match_ct=          0 common::mismatch_ct=         32
+# ** Note: $finish    : /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(517)
+#    Time: 1545 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 16:01:25 on Jun 24,2025
+# vlog -reportprogress 300 top.sv "+incdir+/home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src/" 
+# -- Compiling package top_sv_unit
+# -- Importing package uvm_pkg (uvm-1.2 Built-in)
+# ** Warning: ../AGENT/MASTER_AGENT/axi_monitor.sv(44): (vlog-8386) An enum variable 'this.wr_tx[this.vif.bid].wr_rd_t' of type 'wr_rd' may only be assigned the same enum typed variable or one of its values. Integer Value '1' requires an explicit cast.
+# -- Compiling package uvm_pkg (uvm-1.2 Built-in)
+# -- Compiling interface axi_interface
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 16:01:26 on Jun 24,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# ** Error: (vish-7) Failed to open info file "/home/abhayana/Desktop/scaledge 1/AXI PROTOCOL 5write and 5read/verif/top/work/_info" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 16:01:27 on Jun 24,2025, Elapsed time: 0:04:31
+# Errors: 1, Warnings: 5
+# vsim -novopt -suppress 12110 top -sv_lib /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi "+UVM_VERBOSITY=UVM_NONE" "+UVM_TESTNAME=test_wr_rd" 
+# Start time: 16:01:27 on Jun 24,2025
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_3466/linux_x86_64_gcc-10.3.0/export_tramp.so
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI/AXI PROTOCOL till scoreboard  @@correct/verif/top/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI/AXI PROTOCOL till scoreboard  @@correct/verif/top/work.top_sv_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI/AXI PROTOCOL till scoreboard  @@correct/verif/top/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.top_sv_unit
+# Loading work.top
+# Refreshing /home/abhayana/Desktop/scaledge 1/AXI/AXI PROTOCOL till scoreboard  @@correct/verif/top/work.axi_interface
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.axi_interface
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 111
+# ** Warning: (vsim-8386) Illegal assignment to type 'enum bit[1:0] top_sv_unit::resp_enum' from type 'bit[1:0]': An enum variable may only be assigned the same enum typed variable or one of its values.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit File: ../AGENT/SLAVE_AGENT/axi_responder.sv Line: 45
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 33
+# ** Warning: (vsim-3764) Stand-alone call to function 'get' treated as implicit void cast.
+#    Time: 0 ns  Iteration: 0  Region: /top_sv_unit::seq_wr_rd File: ../AGENT/MASTER_AGENT/axi_sequence.sv Line: 32
+# Compiling /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_3466/linux_x86_64_gcc-10.3.0/exportwrapper.c
+# Loading /tmp/abhayana@vlsiguru8.vlsiguru.com_dpi_3466/linux_x86_64_gcc-10.3.0/vsim_auto_compile.so
+# Loading /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/uvm-1.2/linux_x86_64/uvm_dpi.so
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               test_wr_rd              -     @339 
+#   env                      axi_env                 -     @350 
+#     magent                 axi_magent              -     @365 
+#       cov                  axi_cov                 -     @558 
+#         analysis_imp       uvm_analysis_imp        -     @567 
+#       drv                  axi_driver              -     @529 
+#         rsp_port           uvm_analysis_port       -     @548 
+#         seq_item_port      uvm_seq_item_pull_port  -     @538 
+#       m_mon                axi_monitor             -     @577 
+#         ap_port            uvm_analysis_port       -     @592 
+#       sqr                  uvm_sequencer           -     @392 
+#         rsp_export         uvm_analysis_export     -     @401 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @519 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sagent                 axi_sagent              -     @374 
+#       resp                 axi_responder           -     @608 
+#       smon                 axi_monitor             -     @617 
+#         ap_port            uvm_analysis_port       -     @756 
+#     sbd                    axi_sbd                 -     @383 
+#       sbd_imp              uvm_analysis_imp        -     @767 
+# --------------------------------------------------------------
+# 
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @838      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  541
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @834      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'h48acc74b
+#     [1]         integral      32    'h9447d2e6
+#     [2]         integral      32    'he6d476a9
+#     [3]         integral      32    'hde79269c
+#     [4]         integral      32    'h54dd5443
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h32aa19ba
+#     [12]        integral      32    'h726170de
+#     [13]        integral      32    'h18ea671d
+#     [14]        integral      32    'h5ea2c9bd
+#     [15]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  541
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @805                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    15                             
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  711
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @851      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'hd8f0b7d8
+#     [1]         integral      32    'hb278ffab
+#     [2]         integral      32    'h95b0ea21
+#     [3]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  711
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                  711
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[11]       axi_tx        -     @847      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'hd8f0b7d8
+#     [1]         integral      32    'hb278ffab
+#     [2]         integral      32    'h95b0ea21
+#     [3]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 11                  711
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @843                           
+#   burst_len                    integral      4     'h3                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h838e0d65                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    545                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1241
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[10]       axi_tx        -     @863      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hf44cd051
+#     [1]         integral      32    'h3f1864e2
+#     [2]         integral      32    'h18363382
+#     [3]         integral      32    'h54a2eb5d
+#     [4]         integral      32    'h9972387d
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h8ac5c1bd
+#     [12]        integral      32    'h72dbd471
+#     [13]        integral      32    'h339779ea
+#     [14]        integral      32    'hcbb246b0
+#     [15]        integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 10                 1241
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1241
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[10]       axi_tx        -     @859      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hf44cd051
+#     [1]         integral      32    'h3f1864e2
+#     [2]         integral      32    'h18363382
+#     [3]         integral      32    'h54a2eb5d
+#     [4]         integral      32    'h9972387d
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h8ac5c1bd
+#     [12]        integral      32    'h72dbd471
+#     [13]        integral      32    'h339779ea
+#     [14]        integral      32    'hcbb246b0
+#     [15]        integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 10                 1241
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @855                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'ha                            
+#   addr                         integral      32    'h7c09c9bb                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    715                            
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1531
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @875      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'h67dd577c
+#     [1]         integral      32    'he7b82358
+#     [2]         integral      32    'hb0ba4d79
+#     [3]         integral      32    'h8a9990dc
+#     [4]         integral      32    'hd45f39e6
+#     [5]         integral      32    'h95de8e33
+#     [6]         integral      32    'ha3c40331
+#     [7]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1531
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1531
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @871      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'h67dd577c
+#     [1]         integral      32    'he7b82358
+#     [2]         integral      32    'hb0ba4d79
+#     [3]         integral      32    'h8a9990dc
+#     [4]         integral      32    'hd45f39e6
+#     [5]         integral      32    'h95de8e33
+#     [6]         integral      32    'ha3c40331
+#     [7]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1531
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @867                           
+#   burst_len                    integral      4     'h7                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'h2077455d                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1245                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1641
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @887      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  2     -         
+#     [0]         integral      32    'he7676b  
+#     [1]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1641
+# abhayaaaaaaaaaaaaaaa
+#########################monitor wr_tx#####################                 1641
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# wr_tx[15]       axi_tx        -     @883      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  2     -         
+#     [0]         integral      32    'he7676b  
+#     [1]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor wr_tx##################### 15                 1641
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @879                           
+#   burst_len                    integral      4     'h1                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'hd244baf3                     
+#   dataQ                        da(integral)  0     -                              
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1535                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2141
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @895      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2141
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @899      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h1a2cdfbe
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h48acc74b
+#     [2]         integral      32    'h48acc74b
+#     [3]         integral      32    'h9447d2e6
+#     [4]         integral      32    'h9447d2e6
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h18ea671d
+#     [28]        integral      32    'h18ea671d
+#     [29]        integral      32    'h5ea2c9bd
+#     [30]        integral      32    'h5ea2c9bd
+#     [31]        integral      32    'hc90fe8c7
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02401BA
+# actual_op=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# expected_output=02401BA actual_output=03401BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @891                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h1a2cdfbe                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'h359b6bd                      
+#     [1]                        integral      32    'h73502c4c                     
+#     [2]                        integral      32    'h18398c89                     
+#     [3]                        integral      32    'he18c72f9                     
+#     [4]                        integral      32    'hbcbae943                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'he550bf6b                     
+#     [12]                       integral      32    'h41ccd032                     
+#     [13]                       integral      32    'hc96d3ed7                     
+#     [14]                       integral      32    'h6af73e17                     
+#     [15]                       integral      32    'hdbcd6e1d                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    1645                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2181
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @907      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2181
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @911      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hc90fe8c7
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02801BA
+# actual_op=03701BA
+# expected_output=02801BA actual_output=03701BA
+#########################monitor rd_tx#####################                 2281
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @907      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'hc90fe8c7
+#     [1]         integral      32    'hd8f0b7d8
+#     [2]         integral      32    'hd8f0b7d8
+#     [3]         integral      32    'hb278ffab
+#     [4]         integral      32    'hb278ffab
+#     [5]         integral      32    'h95b0ea21
+#     [6]         integral      32    'h95b0ea21
+#     [7]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  8     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     [5]         integral      32    'h1       
+#     [6]         integral      32    'h1       
+#     [7]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2281
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[11]       axi_tx        -     @911      
+#   burst_len     integral      4     'h3       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hb       
+#   addr          integral      32    'h838e0d65
+#   dataQ         da(integral)  8     -         
+#     [0]         integral      32    'hc90fe8c7
+#     [1]         integral      32    'hd8f0b7d8
+#     [2]         integral      32    'hd8f0b7d8
+#     [3]         integral      32    'hb278ffab
+#     [4]         integral      32    'hb278ffab
+#     [5]         integral      32    'h95b0ea21
+#     [6]         integral      32    'h95b0ea21
+#     [7]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  8     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     [5]         integral      32    'h1       
+#     [6]         integral      32    'h1       
+#     [7]         integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02A01BA
+# actual_op=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# expected_output=02A01BA actual_output=03701BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @903                           
+#   burst_len                    integral      4     'h3                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hb                            
+#   addr                         integral      32    'h838e0d65                     
+#   dataQ                        da(integral)  4     -                              
+#     [0]                        integral      32    'hed2d472                      
+#     [1]                        integral      32    'hd45e5275                     
+#     [2]                        integral      32    'hd54d3e24                     
+#     [3]                        integral      32    'h71691c1f                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2145                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2321
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @919      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2321
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @923      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hd0bf4c29
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+# expext_op=02E01BA
+# actual_op=03A01BA
+# expected_output=02E01BA actual_output=03A01BA
+#########################monitor rd_tx#####################                 2781
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @919      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'hd0bf4c29
+#     [1]         integral      32    'hf44cd051
+#     [2]         integral      32    'hf44cd051
+#     [3]         integral      32    'h3f1864e2
+#     [4]         integral      32    'h3f1864e2
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h339779ea
+#     [28]        integral      32    'h339779ea
+#     [29]        integral      32    'hcbb246b0
+#     [30]        integral      32    'hcbb246b0
+#     [31]        integral      32    'hdbc00632
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2781
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[10]       axi_tx        -     @923      
+#   burst_len     integral      4     'hf       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'ha       
+#   addr          integral      32    'h7c09c9bb
+#   dataQ         da(integral)  32    -         
+#     [0]         integral      32    'hd0bf4c29
+#     [1]         integral      32    'hf44cd051
+#     [2]         integral      32    'hf44cd051
+#     [3]         integral      32    'h3f1864e2
+#     [4]         integral      32    'h3f1864e2
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h339779ea
+#     [28]        integral      32    'h339779ea
+#     [29]        integral      32    'hcbb246b0
+#     [30]        integral      32    'hcbb246b0
+#     [31]        integral      32    'hdbc00632
+#   respQ         da(integral)  32    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [27]        integral      32    'h1       
+#     [28]        integral      32    'h1       
+#     [29]        integral      32    'h1       
+#     [30]        integral      32    'h1       
+#     [31]        integral      32    'h0       
+# ----------------------------------------------
+# expext_op=03001BA
+# actual_op=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# expected_output=03001BA actual_output=03A01BA
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @915                           
+#   burst_len                    integral      4     'hf                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'ha                            
+#   addr                         integral      32    'h7c09c9bb                     
+#   dataQ                        da(integral)  16    -                              
+#     [0]                        integral      32    'h2143efcc                     
+#     [1]                        integral      32    'h6f83d16f                     
+#     [2]                        integral      32    'h79fd1b0c                     
+#     [3]                        integral      32    'h4174a544                     
+#     [4]                        integral      32    'h8c9350c4                     
+#     ...                        ...           ...   ...                            
+#     [11]                       integral      32    'h6292146                      
+#     [12]                       integral      32    'h8fc93963                     
+#     [13]                       integral      32    'hfeff305a                     
+#     [14]                       integral      32    'heeec73c                      
+#     [15]                       integral      32    'h36baf7b7                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2285                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 2821
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @931      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 2821
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @935      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'hdbc00632
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @931      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hdbc00632
+#     [1]         integral      32    'h67dd577c
+#     [2]         integral      32    'h67dd577c
+#     [3]         integral      32    'he7b82358
+#     [4]         integral      32    'he7b82358
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h95de8e33
+#     [12]        integral      32    'h95de8e33
+#     [13]        integral      32    'ha3c40331
+#     [14]        integral      32    'ha3c40331
+#     [15]        integral      32    'h8917605f
+#   respQ         da(integral)  16    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h1       
+#     [12]        integral      32    'h1       
+#     [13]        integral      32    'h1       
+#     [14]        integral      32    'h1       
+#     [15]        integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3041
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @935      
+#   burst_len     integral      4     'h7       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'h2077455d
+#   dataQ         da(integral)  16    -         
+#     [0]         integral      32    'hdbc00632
+#     [1]         integral      32    'h67dd577c
+#     [2]         integral      32    'h67dd577c
+#     [3]         integral      32    'he7b82358
+#     [4]         integral      32    'he7b82358
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h95de8e33
+#     [12]        integral      32    'h95de8e33
+#     [13]        integral      32    'ha3c40331
+#     [14]        integral      32    'ha3c40331
+#     [15]        integral      32    'h8917605f
+#   respQ         da(integral)  16    -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h1       
+#     [4]         integral      32    'h1       
+#     ...         ...           ...   ...       
+#     [11]        integral      32    'h1       
+#     [12]        integral      32    'h1       
+#     [13]        integral      32    'h1       
+#     [14]        integral      32    'h1       
+#     [15]        integral      32    'h0       
+# ----------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @927                           
+#   burst_len                    integral      4     'h7                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'h2077455d                     
+#   dataQ                        da(integral)  8     -                              
+#     [0]                        integral      32    'hbb69e0a0                     
+#     [1]                        integral      32    'h33c9e8bd                     
+#     [2]                        integral      32    'hf00f6a54                     
+#     [3]                        integral      32    'h21d4e65a                     
+#     [4]                        integral      32    'he4d76d56                     
+#     [5]                        integral      32    'hd5dfdac8                     
+#     [6]                        integral      32    'h13cae47d                     
+#     [7]                        integral      32    'h5b4d954                      
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    2785                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+#########################monitor rd_tx#####################                 3081
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @943      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3081
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @947      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  1     -         
+#     [0]         integral      32    'h8917605f
+#   respQ         da(integral)  1     -         
+#     [0]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3121
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @943      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'h8917605f
+#     [1]         integral      32    'he7676b  
+#     [2]         integral      32    'he7676b  
+#     [3]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  4     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h0       
+# ----------------------------------------------
+#########################monitor rd_tx#####################                 3121
+# ----------------------------------------------
+# Name            Type          Size  Value     
+# ----------------------------------------------
+# rd_tx[15]       axi_tx        -     @947      
+#   burst_len     integral      4     'h1       
+#   burst_size    integral      3     'h2       
+#   burst_type_t  burst_type    2     INCR      
+#   id            integral      4     'hf       
+#   addr          integral      32    'hd244baf3
+#   dataQ         da(integral)  4     -         
+#     [0]         integral      32    'h8917605f
+#     [1]         integral      32    'he7676b  
+#     [2]         integral      32    'he7676b  
+#     [3]         integral      32    'h39fe3c9f
+#   respQ         da(integral)  4     -         
+#     [0]         integral      32    'h0       
+#     [1]         integral      32    'h1       
+#     [2]         integral      32    'h1       
+#     [3]         integral      32    'h0       
+# ----------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type          Size  Value                          
+# ----------------------------------------------------------------------------------
+# req                            axi_tx        -     @939                           
+#   burst_len                    integral      4     'h1                            
+#   burst_size                   integral      3     'h2                            
+#   burst_type_t                 burst_type    2     INCR                           
+#   id                           integral      4     'hf                            
+#   addr                         integral      32    'hd244baf3                     
+#   dataQ                        da(integral)  2     -                              
+#     [0]                        integral      32    'hc0eee374                     
+#     [1]                        integral      32    'h2ada2a27                     
+#   respQ                        da(integral)  0     -                              
+#   begin_time                   time          64    3045                           
+#   depth                        int           32    'd2                            
+#   parent sequence (name)       string        3     seq                            
+#   parent sequence (full name)  string        31    uvm_test_top.env.magent.sqr.seq
+#   sequencer                    string        27    uvm_test_top.env.magent.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO axi_test.sv(18) @ 3625: uvm_test_top [TESTCASE FAILED] common::match_ct=          0 common::mismatch_ct=         74
+# ** Note: $finish    : /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh(517)
+#    Time: 3625 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at /home/tools/mentor/MENTOR_INSTALL/qustsim_2024.3/questasim/verilog_src/uvm-1.2/src//base/uvm_root.svh line 517
+# End time: 16:03:12 on Jun 24,2025, Elapsed time: 0:01:45
+# Errors: 0, Warnings: 5
